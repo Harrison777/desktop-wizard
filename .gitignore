@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+Firmware/build/
+Firmware/managed_components/
+Firmware/sdkconfig
+Firmware/sdkconfig.old
+Simulator/.wizard*
+Simulator/prefs.json
+Simulator/preferences.json
